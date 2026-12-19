@@ -1,0 +1,8 @@
+M54 Logger - compilation (Windows)
+1. Installe Android Studio, ouvre le dossier M54Logger, laisse Gradle synchroniser.
+2. Build > Build Bundle(s)/APK(s) > Build APK(s). Fichier: app/build/outputs/apk/debug/app-debug.apk
+3. Copie l'APK sur la cle USB, ouvre-le depuis le gestionnaire de fichiers de l'autoradio.
+Sans Android Studio: pousse ce dossier sur un depot GitHub, onglet Actions > build > telecharge l'artefact.
+Appaire l'ELM327 dans les reglages Bluetooth de l'autoradio avant de lancer l'app.
+Les logs CSV sont dans Android/data/com.m54logger/files/.
+Nm/ch = estimation (charge x courbe M54B30 stock), a recaler dans TorqueModel.kt.
